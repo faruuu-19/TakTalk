@@ -1,0 +1,3 @@
+{
+  "extends": "./tactalk-accessibility-messenger/tsconfig.json"
+}
